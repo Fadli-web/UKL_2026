@@ -48,8 +48,7 @@ export default function AuthPage() {
       const userRole = res.data.role;
       if (userRole === "MANAGER") {
         router.push("/manager");
-      }
-      if (userRole === "CASHIER") {
+      } else if (userRole === "CASHIER") {
         router.push("/cashier");
       } else {
         router.push("/customer");

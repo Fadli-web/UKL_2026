@@ -24,7 +24,7 @@ export function useAuth(allowedRoles?: string[]) {
   useEffect(() => {
     const s = getSession();
     if (!s) {
-      router.replace("/auth");
+      router.replace("/auth/login");
       return;
     }
     if (allowedRoles && !allowedRoles.includes(s.role ?? "")) {
@@ -38,7 +38,7 @@ export function useAuth(allowedRoles?: string[]) {
 
   const logout = () => {
     clearSession();
-    router.replace("/auth");
+    router.replace("/auth/login");
   };
 
   return { session, checking, logout };

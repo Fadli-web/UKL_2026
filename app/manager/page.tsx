@@ -604,7 +604,7 @@ export default function ManagerPage() {
 
   const logout = () => {
     localStorage.clear();
-    router.replace("/auth/login");
+    router.replace("/auth");
   };
 
   const navItems: { key: Tab; label: string; icon: string }[] = [

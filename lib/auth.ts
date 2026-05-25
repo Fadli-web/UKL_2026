@@ -11,7 +11,7 @@ export interface LoginPayload {
 export interface RegisterPayload {
   username: string;
   password: string;
-  role: "CUSTOMER" | "MANAGER";
+  role: "CUSTOMER" | "MANAGER" | "CASHIER";
 }
 
 export interface AuthResponse {
